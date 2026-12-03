@@ -1,14 +1,15 @@
+import { ApolloProvider } from "@apollo/client/react";
+import { Stack } from "expo-router";
 
-import { Stack } from 'expo-router';
+import { apolloClient } from "@/lib/apollo/client";
 
 export default function RootLayout() {
   return (
-    <Stack screenOptions={{ headerShown: false }}>
-      <Stack.Screen name="(tabs)" />
-      <Stack.Screen
-        name="products/[id]"
-        options={{ headerShown: false }}
-      />
-    </Stack>
+    <ApolloProvider client={apolloClient}>
+      <Stack screenOptions={{ headerShown: false }}>
+        <Stack.Screen name="(tabs)" />
+        <Stack.Screen name="products/[id]" options={{ headerShown: false }} />
+      </Stack>
+    </ApolloProvider>
   );
 }

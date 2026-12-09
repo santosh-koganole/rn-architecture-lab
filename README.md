@@ -54,3 +54,21 @@ Join our community of developers creating universal apps.
 
 - [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
 - [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+
+## Stepped I follow during this journey
+
+[1] Created the Expo TypeScript project.
+[2] Configured Android Studio, ADB and Pixel emulator.
+[3] Successfully launched the app on Android, iOS and Web.
+[4] Configured Git and GitHub.
+[5]  Pushed your local code to rn-architecture-lab.
+
+[6] Zustand store created.
+[7] Edit Product form implemented.
+[8] Form validation added.
+[9] Product Details connected to Zustand.
+[10] Inventory connected to Zustand.
+[11] Price and stock updates reflected across screens.
+[12] Navigation issue fixed.
+
+[13] Generated EAS cloud build for android(.apk) running successfully on emulator.
